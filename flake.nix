@@ -9,7 +9,7 @@
   outputs = inputs@{ flake-parts, ... }:
     let
       version = (builtins.fromJSON (builtins.readFile ./.claude-plugin/plugin.json)).version;
-      vendorHash = "sha256-4Q6C2gJlTRzpSd7XYZecegXWFZ4Rsa6zZ6gzp3buMUA=";
+      vendorHash = "sha256-7/N/rBEARlu0jOGJZsQFlQCdjRzhPzzBn4CGMEQcW4E=";
     in
     flake-parts.lib.mkFlake { inherit inputs; } {
       systems = [ "x86_64-linux" "aarch64-linux" "x86_64-darwin" "aarch64-darwin" ];
