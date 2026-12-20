@@ -3,11 +3,11 @@ module github.com/noamsto/resolved
 go 1.26.7
 
 require (
-	charm.land/bubbletea/v2 v2.3.0
+	charm.land/bubbletea/v2 v2.4.1
 	charm.land/lipgloss/v2 v2.1.1
 	github.com/alecthomas/chroma/v2 v2.27.0
 	github.com/alecthomas/kong v1.17.0
-	github.com/charmbracelet/x/ansi v0.12.0
+	github.com/charmbracelet/x/ansi v0.12.1
 	golang.org/x/sync v0.25.0
 	golang.org/x/term v0.49.0
 )
